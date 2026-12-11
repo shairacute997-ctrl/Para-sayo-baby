@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="tl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>May Surprise Ako Para Sa'yo ❤️</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;font-family:Arial,sans-serif;background:linear-gradient(145deg,#ffe1ec,#fff2f6,#fce4ff);color:#6b2944;display:flex;align-items:center;justify-content:center;padding:24px;overflow-x:hidden}
+.card{width:min(100%,520px);background:#ffffffdf;border:1px solid #fff;border-radius:28px;padding:30px 24px;text-align:center;box-shadow:0 14px 40px #b94f7930;position:relative;z-index:2}
+h1{font-size:clamp(26px,7vw,36px);margin:8px 0 12px}
+p{line-height:1.7}
+.subtitle{font-size:16px;color:#96516d}
+button{border:0;border-radius:999px;background:#e85d91;color:white;padding:15px 24px;font-size:16px;font-weight:bold;box-shadow:0 7px 18px #e85d9145;cursor:pointer;margin-top:14px}
+button:active{transform:scale(.98)}
+#letter{display:none;text-align:left;margin-top:22px;background:#fff7fa;border-radius:18px;padding:20px;line-height:1.8;white-space:pre-line}
+.balloons{position:fixed;inset:0;overflow:hidden;pointer-events:none}
+.balloon{position:absolute;bottom:-120px;width:42px;height:54px;border-radius:50% 50% 45% 45%;opacity:.75;animation:rise 12s linear infinite}
+.balloon:after{content:"";position:absolute;left:19px;top:53px;width:1px;height:70px;background:#c98ca5}
+.balloon:nth-child(1){left:8%;background:#f28ab2;animation-delay:0s}
+.balloon:nth-child(2){left:28%;background:#c9a0ed;animation-delay:3s}
+.balloon:nth-child(3){left:65%;background:#ffb7a5;animation-delay:1.5s}
+.balloon:nth-child(4){left:88%;background:#f4a6c8;animation-delay:5s}
+@keyframes rise{to{transform:translateY(-125vh) rotate(12deg)}}
+.heart{font-size:34px}
+.small{font-size:13px;color:#a66b83;margin-top:20px}
+</style>
+</head>
+<body>
+<div class="balloons"><span class="balloon"></span><span class="balloon"></span><span class="balloon"></span><span class="balloon"></span></div>
+<main class="card">
+  <div class="heart">💗🎈💗</div>
+  <h1>Hiii, love!</h1>
+  <p class="subtitle">May munting surprise ako para sa'yo.<br>Tap mo lang ang button sa baba. 🥰</p>
+  <button id="openBtn" onclick="openLetter()">OPEN YOUR SURPRISE 🎁</button>
+  <section id="letter">
+    <strong>🎈 SURPRISEEEE, LOVE! 🎈</strong><br><br>
+    Una sa lahat, gusto ko munang humingi ng sorry sa'yo. Sorry kung nitong mga nakaraang araw hindi na ako nakakapag-goodnight sa'yo gaya ng dati. Sorry kung minsan hindi na rin ako nakakapagbigay ng oras at atensyon na deserve mo. Alam kong marami na akong pagkukulang sa'yo, at alam kong may mga pagkakataong naghihintay ka lang ng simpleng message mula sa akin pero hindi ko naibibigay.<br><br>
+    Hindi naman sa ayaw na kitang kausapin o hindi na kita naiisip. Sadyang nagiging busy lang talaga ako sa work, lalo na kapag gabi. Minsan pagod na rin ako at hindi ko namamalayan na lumilipas na pala ang oras. Pero sana alam mo na kahit ganoon, hindi ibig sabihin na nakakalimutan na kita.<br><br>
+    Alam kong hindi sapat na sabihin ko lang na busy ako dahil naiintindihan ko rin na kailangan mo ng oras, lambing at atensyon mula sa akin. Ayokong maramdaman mong parang wala na akong pakialam sa'yo. Importante ka sa akin, love.<br><br>
+    Thank you kasi kahit minsan ang kulit ko, kahit marami akong atraso at kahit nagkukulang ako, nandiyan ka pa rin. Thank you sa patience, understanding at sa lahat ng efforts mo para sa atin. Pasensya na kung minsan hindi ko napaparamdam kung gaano ko naa-appreciate lahat ng ginagawa mo.<br><br>
+    Promise, susubukan kong bumawi. Hindi ko man maipapangako na lagi akong available, sisikapin kong magkaroon tayo ng oras para sa isa't isa. Kahit simpleng goodnight, kumustahan o ilang minutong pag-uusap, gusto kong maramdaman mong hindi kita nakakalimutan.<br><br>
+    Ayokong puro sorry na lang ang natatanggap mo sa akin. Gusto kong makita mo rin sa actions ko na willing akong bumawi sa mga pagkukulang ko. Sana huwag ka nang magtampo nang sobra, ha? Hehehe. Mahal na mahal kita! ❤️<br><br>
+    <strong>One balloon for my sorry, one for my thank you, and one for my love for you. 🎈🎈🎈</strong><br>
+    <strong>I LOVE YOU SO MUCHHH! MWA MWA! 😘💗</strong>
+  </section>
+  <p class="small">Made with love, just for you. 💌</p>
+</main>
+<script>
+function openLetter(){
+  document.getElementById('letter').style.display='block';
+  document.getElementById('openBtn').style.display='none';
+}
+</script>
+</body>
+</html>
